@@ -1,4 +1,4 @@
-将铁甲战士替换为《CounterSide》的徐芸，带来完整的角色动画、技能特效、语音与音乐体验。 Replaces the Ironclad with Solovey from CounterSide, featuring character animations, combat effects, voices, and music.
+将静默猎手替换为《CounterSide》的徐芸，带来完整的角色动画、技能特效、语音与音乐体验。 Replaces the Silent with Seo Yoon from CounterSide, featuring character animations, combat effects, voices, and music.
 
 内容 | Features
 
@@ -14,7 +14,7 @@
 
 使用方法 | Installation
 
-需要 BaseLib 3.4.9 或更高版本。订阅后重启游戏，在「设置 → 模组配置 」中调整选项。 Requires BaseLib 3.4.8 or later. Subscribe and restart the game, then configure it under Settings → Mod Configurations.
+需要 BaseLib 3.4.9 或更高版本。订阅后重启游戏，在「设置 → 模组配置 」中调整选项。 Requires BaseLib 3.4.9 or later. Subscribe and restart the game, then configure it under Settings → Mod Configurations.
 
 制作与版权 | Credits & Rights
 
